@@ -10,6 +10,7 @@ node_modules/
 .cache/
 *.exe
 *.dll
+!native-wpf/Moss.Native/Assets/pdfium.dll
 *.pdb
 *.zip
 *.7z
