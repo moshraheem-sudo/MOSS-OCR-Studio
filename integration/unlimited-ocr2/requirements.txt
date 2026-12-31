@@ -1,0 +1,17 @@
+# Pinned dependencies for the isolated Unlimited-OCR 2 Python 3.10 runtime.
+# Install into the dedicated runtime only; never into the global Python.
+# torch / torchvision: install from the CUDA index (cu128 recommended) per the
+# reference implementation; versions are not pinned to a wheel that may not exist.
+torch
+torchvision
+pillow
+transformers==4.52.1
+huggingface-hub==0.36.0
+tokenizers==0.21.4
+addict==2.4.0
+einops==0.8.2
+easydict==1.13
+pymupdf==1.27.2.2
+# optional, for SGLang serving path:
+# sglang (custom wheel in wheel/)
+# fastokens==0.3.2

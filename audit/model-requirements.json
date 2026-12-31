@@ -1,0 +1,265 @@
+[
+  {
+    "ModelId": "win-ar",
+    "DisplayName": "Windows OCR Arabic",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 0,
+    "RecommendedRamGb": 0,
+    "EstimatedDownloadMb": 0,
+    "EstimatedDiskMb": 0,
+    "Runtime": "windows-ocr",
+    "Languages": [
+      "ar"
+    ],
+    "PerformanceTier": "fast",
+    "IsSystemEngine": true,
+    "QuickSetupCandidate": true,
+    "Notes": "Built into Windows. Needs the Arabic language pack."
+  },
+  {
+    "ModelId": "win-en",
+    "DisplayName": "Windows OCR English",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 0,
+    "RecommendedRamGb": 0,
+    "EstimatedDownloadMb": 0,
+    "EstimatedDiskMb": 0,
+    "Runtime": "windows-ocr",
+    "Languages": [
+      "en"
+    ],
+    "PerformanceTier": "fast",
+    "IsSystemEngine": true,
+    "QuickSetupCandidate": true,
+    "Notes": "Built into Windows. Needs the English language pack."
+  },
+  {
+    "ModelId": "native-pdf",
+    "DisplayName": "Native PDF text",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 0,
+    "RecommendedRamGb": 0,
+    "EstimatedDownloadMb": 0,
+    "EstimatedDiskMb": 0,
+    "Runtime": "pdfium",
+    "Languages": [
+      "any"
+    ],
+    "PerformanceTier": "fast",
+    "IsSystemEngine": true,
+    "QuickSetupCandidate": false,
+    "Notes": "Reads an existing PDF text layer only."
+  },
+  {
+    "ModelId": "rapidocr",
+    "DisplayName": "Fast general (light) \u2014 RapidOCR",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 2,
+    "RecommendedRamGb": 4,
+    "EstimatedDownloadMb": 12,
+    "EstimatedDiskMb": 350,
+    "Runtime": "isolated-python-312",
+    "Languages": [
+      "ar",
+      "en"
+    ],
+    "PerformanceTier": "fast",
+    "IsSystemEngine": false,
+    "QuickSetupCandidate": true,
+    "Notes": "Embedded CPython 3.12 \u002B ONNX Runtime. Fast general pages."
+  },
+  {
+    "ModelId": "waraqa",
+    "DisplayName": "Arabic Books (light) \u2014 Waraqa",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 2,
+    "RecommendedRamGb": 4,
+    "EstimatedDownloadMb": 224,
+    "EstimatedDiskMb": 650,
+    "Runtime": "isolated-python-312",
+    "Languages": [
+      "ar"
+    ],
+    "PerformanceTier": "balanced",
+    "IsSystemEngine": false,
+    "QuickSetupCandidate": true,
+    "Notes": "Embedded CPython 3.12 \u002B ONNX Runtime. Printed Arabic books."
+  },
+  {
+    "ModelId": "paddle",
+    "DisplayName": "PaddleOCR PP-OCRv5 Arabic",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 4,
+    "RecommendedRamGb": 8,
+    "EstimatedDownloadMb": 13,
+    "EstimatedDiskMb": 300,
+    "Runtime": "onnxruntime",
+    "Languages": [
+      "ar"
+    ],
+    "PerformanceTier": "fast",
+    "IsSystemEngine": false,
+    "QuickSetupCandidate": true,
+    "Notes": "Shared ONNX Runtime with OCRia; Arabic printed text."
+  },
+  {
+    "ModelId": "paddle-en",
+    "DisplayName": "PaddleOCR PP-OCRv5 English",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 4,
+    "RecommendedRamGb": 8,
+    "EstimatedDownloadMb": 8,
+    "EstimatedDiskMb": 300,
+    "Runtime": "onnxruntime",
+    "Languages": [
+      "en"
+    ],
+    "PerformanceTier": "fast",
+    "IsSystemEngine": false,
+    "QuickSetupCandidate": false,
+    "Notes": "Shares the PP-OCRv5 detector with the Arabic profile."
+  },
+  {
+    "ModelId": "ocria",
+    "DisplayName": "OCRia-nano 1.5",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 4,
+    "RecommendedRamGb": 8,
+    "EstimatedDownloadMb": 58,
+    "EstimatedDiskMb": 250,
+    "Runtime": "onnxruntime",
+    "Languages": [
+      "ar",
+      "en"
+    ],
+    "PerformanceTier": "fast",
+    "IsSystemEngine": false,
+    "QuickSetupCandidate": false,
+    "Notes": "Research editions only (Modified OpenRAIL-M license)."
+  },
+  {
+    "ModelId": "sq-tiny",
+    "DisplayName": "Squiddle PP-OCRv6 Tiny",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 4,
+    "RecommendedRamGb": 8,
+    "EstimatedDownloadMb": 3,
+    "EstimatedDiskMb": 300,
+    "Runtime": "onnxruntime",
+    "Languages": [
+      "ar",
+      "en"
+    ],
+    "PerformanceTier": "fast",
+    "IsSystemEngine": false,
+    "QuickSetupCandidate": false,
+    "Notes": "Shares the PP-OCRv5 detector."
+  },
+  {
+    "ModelId": "sq-small",
+    "DisplayName": "Squiddle PP-OCRv6 Small",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 4,
+    "RecommendedRamGb": 8,
+    "EstimatedDownloadMb": 14,
+    "EstimatedDiskMb": 300,
+    "Runtime": "onnxruntime",
+    "Languages": [
+      "ar",
+      "en"
+    ],
+    "PerformanceTier": "balanced",
+    "IsSystemEngine": false,
+    "QuickSetupCandidate": false,
+    "Notes": "Shares the PP-OCRv5 detector."
+  },
+  {
+    "ModelId": "sq-medium",
+    "DisplayName": "Squiddle PP-OCRv6 Medium",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 4,
+    "RecommendedRamGb": 8,
+    "EstimatedDownloadMb": 64,
+    "EstimatedDiskMb": 350,
+    "Runtime": "onnxruntime",
+    "Languages": [
+      "ar",
+      "en"
+    ],
+    "PerformanceTier": "balanced",
+    "IsSystemEngine": false,
+    "QuickSetupCandidate": false,
+    "Notes": "Shares the PP-OCRv5 detector."
+  },
+  {
+    "ModelId": "nuqta-0.8b",
+    "DisplayName": "Nuqta Arabic OCR 0.8B Q4_K_M",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 4,
+    "RecommendedRamGb": 8,
+    "EstimatedDownloadMb": 729,
+    "EstimatedDiskMb": 1000,
+    "Runtime": "llama.cpp",
+    "Languages": [
+      "ar",
+      "en",
+      "mixed"
+    ],
+    "PerformanceTier": "balanced",
+    "IsSystemEngine": false,
+    "QuickSetupCandidate": true,
+    "Notes": "GGUF \u002B mmproj; optional llama.cpp CPU runtime."
+  },
+  {
+    "ModelId": "nuqta-4b",
+    "DisplayName": "Nuqta Arabic OCR 4B Q4_K_M (Advanced)",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 8,
+    "RecommendedRamGb": 16,
+    "EstimatedDownloadMb": 3407,
+    "EstimatedDiskMb": 4500,
+    "Runtime": "llama.cpp",
+    "Languages": [
+      "ar",
+      "en",
+      "mixed"
+    ],
+    "PerformanceTier": "quality",
+    "IsSystemEngine": false,
+    "QuickSetupCandidate": false,
+    "Notes": "Large; not offered for Quick Setup."
+  },
+  {
+    "ModelId": "paddleocr-vl-1.8",
+    "DisplayName": "PaddleOCR-VL-1.8 \u002B PP-DocLayoutV4",
+    "CpuSupported": true,
+    "GpuSupported": false,
+    "MinimumRamGb": 8,
+    "RecommendedRamGb": 16,
+    "EstimatedDownloadMb": 2500,
+    "EstimatedDiskMb": 5000,
+    "Runtime": "paddle-vl-python\u002Bllama.cpp",
+    "Languages": [
+      "ar",
+      "en",
+      "mixed"
+    ],
+    "PerformanceTier": "quality",
+    "IsSystemEngine": false,
+    "QuickSetupCandidate": false,
+    "Notes": "Document parsing with layout/tables/formulas; not offered for Quick Setup."
+  }
+]

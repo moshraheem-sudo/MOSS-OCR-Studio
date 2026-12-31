@@ -1,0 +1,89 @@
+PID=10020 ALIVE=True
+TEXT: Model compatibility
+TEXT: Quick Setup ? install recommended fast models
+QUICKSETUP_BUTTON_FOUND
+--- REPORT START ---
+=== System Check ? MOSS OCR Studio ===
+Collected (UTC): 2026-12-30T05:58:36.0990075Z
+Data directory: C:\Users\gahzi\Desktop\MOSSStudioLocal-main\MOSSStudioLocal-main\work\syscheck-datadir
+
+-- Operating system --
+Windows: Windows 10 Pro (build 26300) (build 26300)
+x64: yes
+Compatibility: Compatible (Windows 10 2004+ / Windows 11, x64)
+.NET runtime: .NET 8.0.15
+WebView2 runtime: present
+VC++ runtime: present
+Native worker (moss-ocr-studio.exe): present
+PDFium (pdfium.dll): present
+DataRoot writable: yes
+
+-- CPU --
+Manufacturer: AMD
+Model: AMD Ryzen 7 7700X 8-Core Processor
+Cores: 8 physical / 16 logical
+AVX2: supported
+
+-- Memory --
+Total RAM: 31.2 GB
+Available RAM: 15.3 GB
+Adaptive safe reserve: 3.11 GB
+
+-- GPU --
+NVIDIA GPU: NVIDIA GeForce RTX 4070
+NVIDIA driver: 610.88
+VRAM (approx): 12.0 GB
+CUDA driver (nvcuda.dll): present
+Note: a detected NVIDIA GPU does not by itself require CUDA. CPU paths remain the verified default.
+
+-- Storage --
+DataRoot drive: C:\
+Free: 171.4 GB / Total: 930.7 GB
+
+-- Dependencies and languages --
+Windows OCR languages: ar-SA, en-US
+Arabic pack: yes ϊ English pack: yes
+Embedded runtimes: none installed yet
+
+-- Network --
+Internet: reachable
+Hugging Face: reachable
+GitHub: reachable
+
+=== Άη©ο© ε¥­ ιλβκ ? MOSS OCR Studio ===
+Ά©ο¦ ιε¥­ (UTC): 2026-12-30T05:58:36.0990075Z
+κ¤ι§ ι ολΆ: C:\Users\gahzi\Desktop\MOSSStudioLocal-main\MOSSStudioLocal-main\work\syscheck-datadir
+λβκ ιΆ¬δοι: Windows 10 Pro (build 26300) ( λ 26300) ? x64 κ§γνκ
+ιΆνεη: Compatible (Windows 10 2004+ / Windows 11, x64)
+­§© .NET: .NET 8.0.15
+WebView2: κν¤ν§ ϊ VC++: κν¤ν§
+ιγκι ι­ιο (moss-ocr-studio.exe): κν¤ν§ ϊ PDFium: κν¤ν§
+κθλο΅ ιθΆ ΅ εο κ¤ι§ ι ολΆ: λγκ
+ικγι¤: AMD AMD Ryzen 7 7700X 8-Core Processor ? 8 λν΅ εοªοο΅ / 16 κλαηο΅ ϊ AVX2: κ§γνκ
+ι¨θ©΅: 31.2 GB ¤κιορ ϊ 15.3 GB κΆ¥΅
+θ©Ά ι©«νκοΆ: NVIDIA GeForce RTX 4070 ϊ ικ¬δι 610.88 ϊ VRAM χ 12.0 GB ϊ κ¬δι CUDA: κν¤ν§
+κι¥β΅: ν¤ν§ θ©Ά NVIDIA ι ο¤γι κ«© CUDA καιν ρ? κ«© CPU μν ιεΆ©ΰο ικν£η.
+κ«¥΅ ιη©­ γιξ C:\: 171.4 GB κΆ¥΅ κλ 930.7 GB
+ιδΆ Windows OCR: ar-SA, en-US (ιγ© ο΅: λγκ ϊ ιλ¤ιοªο΅: λγκ)
+ οΆ ιΆ¬δοι ικ§κ¤΅: ι ον¤§  γ§
+ι¬ θ΅: ιλΆ©λΆ κΆ¥ ϊ Hugging Face κΆ¥ ϊ GitHub κΆ¥
+
+-- Άνεη ιλκ¨¤ --
+- Windows OCR Arabic: κΆνεη ? System engine ready.
+- Windows OCR English: κΆνεη ? System engine ready.
+- Native PDF text: κΆνεη ? System engine ready.
+- Fast general (light) ? RapidOCR: κΆνεη ? Meets recommended RAM and disk.
+- Arabic Books (light) ? Waraqa: κΆνεη ? Meets recommended RAM and disk.
+- PaddleOCR PP-OCRv5 Arabic: κΆνεη ? Meets recommended RAM and disk.
+- PaddleOCR PP-OCRv5 English: κΆνεη ? Meets recommended RAM and disk.
+- OCRia-nano 1.5: κΆνεη ? Meets recommended RAM and disk.
+- Squiddle PP-OCRv6 Tiny: κΆνεη ? Meets recommended RAM and disk.
+- Squiddle PP-OCRv6 Small: κΆνεη ? Meets recommended RAM and disk.
+- Squiddle PP-OCRv6 Medium: κΆνεη ? Meets recommended RAM and disk.
+- Nuqta Arabic OCR 0.8B Q4_K_M: κΆνεη ? Meets recommended RAM and disk.
+- Nuqta Arabic OCR 4B Q4_K_M (Advanced): κΆνεη ? Meets recommended RAM and disk.
+- PaddleOCR-VL-1.8 + PP-DocLayoutV4: κΆνεη ? Meets recommended RAM and disk.
+
+
+--- REPORT END ---
+MANIFEST_EXISTS=True

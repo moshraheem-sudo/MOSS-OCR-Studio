@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "platform": {
+    "os": "Windows 10/11 x64",
+    "architecture": "x86_64",
+    "cpuFallback": true,
+    "gpuProfiles": "None are currently advertised as inference-verified by Model Manager"
+  },
+  "storage": {
+    "root": "MOSS_DATA_DIR or the existing per-user MOSS OCR Studio data directory",
+    "models": "models/",
+    "runtimes": "runtimes/",
+    "dependencies": "dependencies/",
+    "python": "runtimes/<engine-python-runtime>/",
+    "downloads": "downloads/",
+    "cache": "cache/",
+    "manifests": "manifests/",
+    "logs": "logs/"
+  },
+  "engines": [
+    {
+      "id": "ocria-nano-1.5",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "runtime": {
+        "name": "ONNX Runtime",
+        "version": "1.31.1",
+        "architecture": "win-x64",
+        "sharedPath": "runtimes/onnxruntime/",
+        "modelCopy": "models/ocria-nano/runtime/onnxruntime.dll",
+        "sha256": "cb2fa518b18356617f6f9f460c012501da2819ec7e5c1d80bd8f5de20492db0c",
+        "bytes": 17253728
+      },
+      "model": {
+        "version": "1.5.0",
+        "source": "https://huggingface.co/llamaindex/OCRia-nano/resolve/v1.5.0/",
+        "catalog": "LiteParse 2.23.3 OCRIA_NANO_FILES",
+        "integrity": "Pinned size and SHA-256 per file; LICENSE SHA-256 pinned"
+      },
+      "worker": "src-tauri/target/x86_64-pc-windows-msvc/release/moss-ocr-studio.exe",
+      "install": "Automatic in Research build; actual Arabic inference required for Ready",
+      "status": "Runtime/model installation implemented; Arabic inference quality currently fails the WPF verification phrase"
+    },
+    {
+      "id": "paddleocr-ppocrv5",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "runtime": {
+        "name": "ONNX Runtime",
+        "version": "1.31.1",
+        "architecture": "win-x64",
+        "source": "https://github.com/microsoft/onnxruntime/releases/download/v1.31.1/onnxruntime-win-x64-1.31.1.zip",
+        "archiveBytes": 82929944,
+        "archiveSha256": "5869e26bb25314375f2d5ef1877e3ea06b1543d6c710e6e4a1ec2f7177ab4b2c",
+        "installedPath": "runtimes/onnxruntime/",
+        "runtimeDllSha256": "cb2fa518b18356617f6f9f460c012501da2819ec7e5c1d80bd8f5de20492db0c",
+        "providersDllSha256": "8cea20be64259950cda8643af0ed42c2a424400fc3bb9bb29f9a35cee6b3419f"
+      },
+      "models": {
+        "source": "Publisher-pinned PaddlePaddle model artifacts in src-tauri/src/paddle.rs",
+        "integrity": "Size/SHA-256 and YAML/dictionary checks"
+      },
+      "worker": "Rust --paddle-worker child process",
+      "status": "Shared CPU ONNX Runtime installation and Paddle worker discovery implemented; end-to-end Paddle inference still requires testing"
+    },
+    {
+      "id": "paddleocr-vl-1.8",
+      "languages": [
+        "Arabic",
+        "English",
+        "Mixed"
+      ],
+      "runtime": {
+        "python": "3.12 x64",
+        "path": "runtimes/paddle-vl-py312/",
+        "additional": "llama.cpp CPU server or native CPU backend"
+      },
+      "models": {
+        "source": "Pinned PaddlePaddle Hugging Face revisions in ModelManagerView.Files",
+        "integrity": "Pinned file sizes and SHA-256"
+      },
+      "status": "Model files and workbench exist; clean-machine Python/llama runtime auto-install is not implemented; readiness requires workbench inference"
+    },
+    {
+      "id": "rapidocr-ar",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "runtime": {
+        "python": "CPython 3.12.16 x64 embedded (python-build-standalone 20261215)",
+        "source": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-pc-windows-msvc-install_only.tar.gz",
+        "archiveBytes": 47572318,
+        "archiveSha256": "b5bd28026facbca690b9bd546d98e638a1fa9351298de0896f0d31073c4e7a81",
+        "packages": [
+          "RapidOCR 3.10.1 with the rtl extra (rapidocr[rtl]==3.10.1)",
+          "ONNX Runtime CPU 1.32.0",
+          "OpenCV headless 5.1.0.95",
+          "NumPy 2.5.5",
+          "Pillow 13.0.0",
+          "Shapely 2.2.0",
+          "pyclipper 1.4.0",
+          "python-bidi 0.6.12 and khatt 0.20.0 (RTL)",
+          "omegaconf 2.4.0, PyYAML 6.0.5, requests 2.34.2, tqdm 4.70.2, protobuf 7.37.1 and pinned transitive wheels (24 wheels, current PyPI SHA-256 in --require-hashes)"
+        ],
+        "packagesIntegrity": "Exact versions and SHA-256 per wheel checked by pip --require-hashes",
+        "packagesDownloadBytes": 118181130,
+        "path": "runtimes/rapidocr-ar-py312/",
+        "sitePackages": "runtimes/rapidocr-ar-py312/site-packages/",
+        "worker": "workers/rapidocr-ar/rapidocr_worker.py",
+        "independentFrom": "waraqa-py312, ocrgraft-py312, llama.cpp"
+      },
+      "models": {
+        "source": "monkt/paddleocr-onnx at the pinned revision in LightOcrEngine.cs",
+        "integrity": "Pinned size and SHA-256 per file"
+      },
+      "status": "Runtime, packages, and worker install automatically from Model Manager Download under the configured DataRoot, then model files download and a real Arabic/English OCR test must pass before Ready (verified 2026-12-28)"
+    },
+    {
+      "id": "waraqa",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "runtime": {
+        "python": "CPython 3.12.16 x64 embedded (python-build-standalone 20261215)",
+        "source": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-pc-windows-msvc-install_only.tar.gz",
+        "archiveBytes": 47572318,
+        "archiveSha256": "b5bd28026facbca690b9bd546d98e638a1fa9351298de0896f0d31073c4e7a81",
+        "packages": [
+          "Waraqa 0.1.0 (waraqa==0.1.0)",
+          "ONNX Runtime CPU 1.32.0",
+          "OpenCV headless 5.1.0.95",
+          "NumPy 2.5.5",
+          "Pillow 13.0.0",
+          "pikepdf 10.19.0",
+          "pyclipper 1.4.0",
+          "pypdfium2 5.16.1",
+          "fonttools 4.69.1",
+          "huggingface-hub 2.8.0 and pinned transitive dependencies (28 wheels, current PyPI SHA-256 in --require-hashes)"
+        ],
+        "packagesIntegrity": "Exact versions and SHA-256 per wheel checked by pip --require-hashes",
+        "path": "runtimes/waraqa-py312/",
+        "sitePackages": "runtimes/waraqa-py312/site-packages/",
+        "worker": "workers/waraqa/waraqa_worker.py",
+        "independentFrom": "ocrgraft-py312 (separate searchable-PDF integration)"
+      },
+      "models": {
+        "source": "ieasybooks-org/waraqa at the pinned revision in LightOcrEngine.cs",
+        "integrity": "Pinned size and SHA-256 per file"
+      },
+      "status": "Runtime, packages, and worker install automatically from Model Manager Download under the configured DataRoot, then model files download and a real Arabic OCR test must pass before Ready"
+    },
+    {
+      "id": "nuqta",
+      "languages": [
+        "Arabic",
+        "English",
+        "Mixed"
+      ],
+      "runtime": {
+        "name": "llama.cpp",
+        "profile": "b13159 CPU",
+        "path": "runtime/llama-cpp/b13159-cpu/",
+        "status": "No automatic pinned runtime download is currently available"
+      },
+      "models": {
+        "source": "Pinned Hugging Face URLs in ModelManagerView.Files",
+        "integrity": "File size and SHA-256 pinned"
+      },
+      "status": "Model download and local benchmark verification exist; runtime install is separate"
+    },
+    {
+      "id": "windows-ocr",
+      "languages": [
+        "Installed Windows OCR language packs"
+      ],
+      "runtime": {
+        "name": "Windows.Media.Ocr",
+        "managedBy": "Windows language capabilities",
+        "install": "Capability detection; Windows Settings handles language pack changes"
+      },
+      "status": "System runtime detection and inference integration exist; app cannot silently add OS language capabilities"
+    },
+    {
+      "id": "ocrgraft",
+      "languages": [
+        "Arabic PDF text placement"
+      ],
+      "runtime": {
+        "python": "3.12 x64",
+        "path": "runtimes/ocrgraft-py312/",
+        "packages": "ocrgraft dependencies"
+      },
+      "status": "Integrated as an AI-assisted PDF tool; runtime package recreation is not automated"
+    },
+    {
+      "id": "native-pdf-text",
+      "languages": [
+        "Any embedded PDF text"
+      ],
+      "runtime": {
+        "name": "Rust worker + bundled PDFium",
+        "externalRuntime": false
+      },
+      "status": "Available without model or Python runtime"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "model_id": "baidu/Unlimited-OCR-2",
+  "revision": "main",
+  "modeling_unlimitedocr_sha256": "f6df813cef23cc28b1daca40fd8cb20740d05a238e7b9dfa2334531fdcf39f1f",
+  "min_vram_gb": 10,
+  "recommended_vram_gb": 12,
+  "min_disk_gb": 18,
+  "min_ram_gb": 16,
+  "python": "3.10",
+  "torch": "2.13.0 (reference); use latest CUDA wheel from cu128 index in practice",
+  "transformers": "4.52.1",
+  "huggingface_hub": "0.36.0",
+  "tokenizers": "0.21.4",
+  "total_bytes": 6699197229,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 2048,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "_sparse_base_impl.py",
+      "size": 221755,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "config.json",
+      "size": 5525,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "configuration_deepseek_v2.py",
+      "size": 10720,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "conversation.py",
+      "size": 9253,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "dash_attention.py",
+      "size": 71465,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "deepencoder.py",
+      "size": 37939,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "generation_config.json",
+      "size": 111,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "model-00001-of-00002.safetensors",
+      "size": 4998430312,
+      "sha256_lfs": "4c40b740f209fd7682040d4ebf19409208acde5c401ccd2dde426d0f41542f18",
+      "xet_hash": "e83e22979e05cbe14b2f51bd50a1d24b79ba835fc9deb0ddef98bb1be36b38c0"
+    },
+    {
+      "path": "model-00002-of-00002.safetensors",
+      "size": 1689875264,
+      "sha256_lfs": "9490b82fa47f89e5110eb5577f8ab1b6694c12121905dbc086ddb10207a4ba0c",
+      "xet_hash": "6577cc7c0fd1da8f40e19810efde2a44d40662ce60b32aa7df111334e62099b2"
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "size": 254054,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "modeling_deepseekv2.py",
+      "size": 25572,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "modeling_unlimitedocr.py",
+      "size": 55724,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "packing_patch.py",
+      "size": 8110,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "sparse_gather_e2e_triton.py",
+      "size": 18058,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "sparse_gather_triton.py",
+      "size": 23860,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "special_tokens_map.json",
+      "size": 549,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "tokenizer.json",
+      "size": 9980278,
+      "sha256_lfs": null,
+      "xet_hash": null
+    },
+    {
+      "path": "tokenizer_config.json",
+      "size": 166632,
+      "sha256_lfs": null,
+      "xet_hash": null
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "folder": "C:\\Users\\gahzi\\Desktop\\MOSSStudioLocal-main\\MOSSStudioLocal-main\\work\\تصدير بادل النهائي",
+  "basename": "نتيجة المستند الكامل",
+  "files": {
+    "نتيجة المستند الكامل.json": {
+      "exists": true,
+      "bytes": 473334,
+      "sha256": "3679c457af9971ee102bc6368262e132cf1a5917d518b9af47132398b54f343d"
+    },
+    "نتيجة المستند الكامل.md": {
+      "exists": true,
+      "bytes": 78617,
+      "sha256": "5e6c7600e10af4b19749cb14b05f6e584cf0e1dddc79b24bc019abe55e5eb203"
+    },
+    "نتيجة المستند الكامل.txt": {
+      "exists": true,
+      "bytes": 78611,
+      "sha256": "9d7cabf5053c7d130faf275fae403d25fe068ec5e7eafff63dd18a03935703d6"
+    }
+  },
+  "checkpoint": {
+    "state": "completed",
+    "page_count": 21,
+    "done": 21,
+    "order_1_to_21": true,
+    "all_nonempty_text": true,
+    "min_text_len": 1562,
+    "max_text_len": 5657,
+    "min_regions": 8,
+    "total_regions": 304
+  },
+  "json": {
+    "valid_json": true,
+    "document": "academic-21pages.pdf",
+    "sha256": "3a1d3370fe016694994724e495abd20f12f686ca187ca6035b76cdd7e32fdd6a",
+    "task": "parse",
+    "page_count": 21,
+    "state": "completed",
+    "completed_pages": 21,
+    "failed_pages": [],
+    "pages_len": 21,
+    "page_order_1_to_21": true,
+    "all_done": true,
+    "all_nonempty_text": true,
+    "texts_equal_checkpoint": true,
+    "min_regions": 8,
+    "total_regions": 304,
+    "arabic_chars_total": 0,
+    "timing_resume": true,
+    "total_page_inference_seconds": 1597.41
+  },
+  "md": {
+    "exists": true,
+    "chars": 78510,
+    "arabic_chars": 0,
+    "separator_count": 21,
+    "separator_order_1_to_21": true,
+    "failed_markers": 0,
+    "has_header": true
+  },
+  "txt": {
+    "exists": true,
+    "chars": 78504,
+    "arabic_chars": 0,
+    "separator_count": 21,
+    "separator_order_1_to_21": true,
+    "failed_markers": 0,
+    "has_header": null
+  }
+}

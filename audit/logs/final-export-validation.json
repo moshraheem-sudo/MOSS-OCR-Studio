@@ -1,0 +1,32 @@
+﻿{
+    "نتيجة عربي نهائي.txt":  {
+                                 "exists":  true,
+                                 "bytes":  560,
+                                 "chars":  303,
+                                 "arabic":  257,
+                                 "matchesBase":  true
+                             },
+    "نتيجة عربي نهائي.md":  {
+                                "exists":  true,
+                                "bytes":  560,
+                                "chars":  303,
+                                "arabic":  257,
+                                "matchesBase":  true
+                            },
+    "نتيجة عربي نهائي.docx":  {
+                                  "exists":  true,
+                                  "bytes":  2514,
+                                  "entries":  6,
+                                  "xmlValid":  true,
+                                  "textChars":  973,
+                                  "arabic":  257
+                              },
+    "نتيجة عربي نهائي original.docx":  {
+                                           "exists":  true,
+                                           "bytes":  2514,
+                                           "entries":  6,
+                                           "xmlValid":  true,
+                                           "textChars":  973,
+                                           "arabic":  257
+                                       }
+}

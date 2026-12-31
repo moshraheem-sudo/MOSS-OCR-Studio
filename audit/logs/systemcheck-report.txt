@@ -1,0 +1,47 @@
+Captured from running Research WPF build; Help -> System Check (2026-12-30).
+Data directory: work/syscheck-datadir (isolated test DataRoot).
+
+=== System Check — MOSS OCR Studio ===
+Collected (UTC): 2026-12-30T04:50:09Z
+
+-- Operating system --
+Windows: Windows 10 Pro (build 26300)
+x64: yes
+Compatibility: Compatible (Windows 10 2004+ / Windows 11, x64)
+.NET runtime: .NET 8.0.15
+WebView2 runtime: present
+VC++ runtime: present
+Native worker (moss-ocr-studio.exe): present
+PDFium (pdfium.dll): present
+DataRoot writable: yes
+
+-- CPU --
+Manufacturer: AMD
+Model: AMD Ryzen 7 7700X 8-Core Processor
+Cores: 8 physical / 16 logical
+AVX2: supported
+
+-- Memory --
+Total RAM: 31.2 GB
+Available RAM: 15.4 GB
+Adaptive safe reserve: 3.11 GB
+
+-- GPU --
+NVIDIA GPU: NVIDIA GeForce RTX 4070
+NVIDIA driver: 610.88
+VRAM (approx): 12.0 GB
+CUDA driver (nvcuda.dll): present
+
+-- Storage --
+DataRoot drive: C:\
+Free: 181.7 GB / Total: 930.7 GB
+
+-- Dependencies and languages --
+Windows OCR languages: ar-SA, en-US
+Arabic pack: yes · English pack: yes
+Embedded runtimes: none installed yet
+
+-- Network --
+Hugging Face: reachable
+GitHub: reachable
+(Model Requirements manifest written: MANIFEST_EXISTS=True)

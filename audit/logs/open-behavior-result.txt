@@ -1,0 +1,13 @@
+﻿PID=32488 title=MOSS OCR Studio
+T1_dialog_opened=True count=1
+T1_after_cancel_dialog_max=0
+T1_error_dialog_shown=False
+T2_rep1 opened=True during=1 after=0
+T2_rep2 opened=True during=1 after=0
+T2_rep3 opened=True during=1 after=0
+T3_existing_open=True dialogs=0
+T4_arabic_open=True dialogs=0
+T5_missing_dialogs=2
+T5_after_cancel_dialog_max=2
+T5_app_extra_error_box=False
+shot=C:\Users\gahzi\Desktop\MOSSStudioLocal-main\MOSSStudioLocal-main\work\ui-shots\open-behavior-fixed.png
